@@ -1,0 +1,6 @@
+{
+  "whisper_model": "medium",
+  "language": "fr",
+  "port": 8443,
+  "claude_model": "claude-opus-5-5"
+}
